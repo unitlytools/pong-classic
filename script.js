@@ -12,20 +12,12 @@ var gameState = 0; // 0: initial, 1: running, 2: idle, 3: win, 4:over
 
  
 document.addEventListener('keydown', function (e) {
-    if(gameState == 0){
-        if(32 == e.keyCode)
-            gameState = 1;
-    }
-    
-    if(gameState == 3 || gameState == 4){
-        if(32 == e.keyCode){
-            init();
-            gameState = 1;
-        }
-    }
-	
     keys[e.keyCode] = true;
     e.preventDefault();
+});
+
+document.addEventListener('keyup', function (e) {
+    delete keys[e.keyCode];
 });
 
 document.addEventListener('keyup', function (e) {
@@ -239,6 +231,7 @@ function drawOverMenu(){
     ctx.textAlign = "center";
     ctx.fillText("Game Over", canvas.width/2, canvas.height/2);
     ctx.fillText("Press the spacebar to restart", canvas.width/2, canvas.height/2 + 40);
+	startBtn.style.display = "block";
 
 }
 
@@ -248,6 +241,7 @@ function drawWinMenu(){
     ctx.textAlign = "center";
     ctx.fillText("You Win", canvas.width/2, canvas.height/2);
     ctx.fillText("Press the spacebar to restart", canvas.width/2, canvas.height/2 + 40);
+	startBtn.style.display = "block";
 }
 
 
@@ -294,3 +288,16 @@ function loop() { /*The loop function will continuously call the draw function a
 }
 
 loop();
+
+var startBtn = document.getElementById("startBtn");
+
+startBtn.addEventListener("click", function() {
+    if (gameState === 0) {
+        gameState = 1;
+        startBtn.style.display = "none";
+    } else if (gameState === 3 || gameState === 4) {
+        init();
+        gameState = 1;
+        startBtn.style.display = "none";
+    }
+});
