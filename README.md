@@ -1,13 +1,13 @@
 # 🏓 Pong Classic — The Retro Arcade Game
 
-A fun and nostalgic **Pong Game** built with **HTML, CSS, and JavaScript**.  
+A fun and nostalgic **Pong Game** built with **HTML and JavaScript**.  
 Experience the classic arcade gameplay directly in your browser — no installation needed!
 
 ---
 
 ## 🌐 Live Demo  
 Try it here 👇  
-👉 [**Play Pong Game**](https://unitlytools.blogspot.com/p/pong-game.html)
+👉 [**Play Pong Game**](https://unitlytools.github.io/pong-classic/)
 
 ---
 
@@ -16,7 +16,7 @@ Try it here 👇
 - 🧠 Simple yet addictive gameplay  
 - 🔊 Realistic ball bounce and speed increase  
 - 🏆 Score tracking system  
-- 📱 Fully responsive for desktop & mobile  
+- 📱 Fully responsive for desktop 
 - ⚡ Lightweight — runs locally without servers  
 
 ---
@@ -30,8 +30,7 @@ Try it here 👇
 ---
 
 ## 💻 Tech Stack
-- **HTML**  
-- **CSS**  
+- **HTML**   
 - **JavaScript (Vanilla JS)**  
 
 ---
